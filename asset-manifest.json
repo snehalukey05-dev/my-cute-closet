@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/my-cute-closet/static/css/main.a71b300f.css",
+    "main.js": "/my-cute-closet/static/js/main.8edeaf27.js",
+    "static/js/453.f0d7389a.chunk.js": "/my-cute-closet/static/js/453.f0d7389a.chunk.js",
+    "index.html": "/my-cute-closet/index.html",
+    "main.a71b300f.css.map": "/my-cute-closet/static/css/main.a71b300f.css.map",
+    "main.8edeaf27.js.map": "/my-cute-closet/static/js/main.8edeaf27.js.map",
+    "453.f0d7389a.chunk.js.map": "/my-cute-closet/static/js/453.f0d7389a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a71b300f.css",
+    "static/js/main.8edeaf27.js"
+  ]
+}
